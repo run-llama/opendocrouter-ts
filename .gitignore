@@ -9,4 +9,5 @@ dist-deno
 /*.tgz
 .idea/
 .eslintcache
+.attw.json
 oidc
